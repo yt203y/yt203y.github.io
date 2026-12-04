@@ -6,7 +6,7 @@ modified: 2026-09-06
 
 {% include base_path %}
 {% include toc %}
-
+<img src='/images/stt52.png'>
 <img src='/images/vantage-point-may2026.jpeg'>
 <img src='/images/eating-2024.jpeg'>
 
