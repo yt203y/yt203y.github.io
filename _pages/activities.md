@@ -8,27 +8,34 @@ modified: 2026-12-04
 {% include toc %}
 
 ## Academic Activities  
+
 ### STT52  (2026)
 @Khon Kaen, November 2026
 
 <img src='/images/stt52.jpg' width="50%">
 
-Wandee Inwong presented her poster on the Docking/MD of orientin/vitexin on tyrosinase. This work is the collaboration with Asst.Prof.Dr. Warangkana Pornputtapitak of Mahidol University.
+Wandee Inwong presented her poster on the Docking/MD of orientin/vitexin on tyrosinase. This work is a collaboration with Asst.Prof.Dr. Warangkana Pornputtapitak of Mahidol University.
 
 <img src='/images/stt-wandee.jpg' width="50%">
 
-Thittipattra Buabanprom presented her poster on the membrane simulation of Niosome. This work is the collaboration with Assoc.Prof.Dr. Pitchayanoot Rotkrua and Assoc.Prof.Dr. Boonchoy Soontornworajit.
+Thittipattra Buabanprom presented her poster on the Niosome membrane simulation. This work is a collaboration with Assoc.Prof.Dr. Pitchayanoot Rotkrua and Assoc.Prof.Dr. Boonchoy Soontornworajit of Thammasat University.
 
 <img src='/images/stt-thitipattra.jpg' width="50%">
 
-Thittipattra Buabanprom received the bronze medal from the 2026 Young Rising Stars of Science Award
+Thittipattra Buabanprom received a bronze medal from the 2026 Young Rising Stars of Science Award.
 
 <img src='/images/stt-bronze.jpg' width="50%">
+
+### Cancer Research Institute, USM visit
+
+A visit to Prof.Dr. Marimuthu Citartan's laboratory at the Cancer Research Institute, University of Sain Malaysia, Penang, Malaysia in October 2026. Prof. Citartan ("Cita") collaborated with us on LeptDapt apatamer which resulted in ACS Omega publication. We plan to collaborate further in the use of aptamer in Cancer and Infectious diseases treatment & diagnostics. He also agreed to be thesis co-advisor for Mr. Tri C. Vu's PhD study. 
+
+<img src='/images/cita.jpg' width="50%">
 
 
 ### YCU-TU Mini Symposium at Faculty of Science and Technology, Thammasat University 2025
 
-A groups of Faculties and students from Yokohama City University (YCU) visited Thammasat University. This is from the mini-symposium during their visit. 
+A groups of Faculties and students from Yokohama City University (YCU) visited Thammasat University. This photo is from the mini-symposium during their visit. 
 
 <img src='/images/ycu-tu-visit.jpg' width="50%">
 
@@ -41,7 +48,7 @@ Students enjoyed relaxation at the famous Future Park & Zpell Rangsit ("arguably
 
 @Palladium hotel, Bangkok, June 2025
 
-Group photos with other Thammasat Faculties (Asst.Prof.Dr.Panichakorn Jaiyong, Asst.Prof.Dr. Sasikarn Seetasang) 
+Group photo with other Thammasat Faculties (Asst.Prof.Dr.Panichakorn Jaiyong, Asst.Prof.Dr. Sasikarn Seetasang, Asst.Prof.Dr. Jiraporn Arunpanichlert) 
 
 <img src='/images/acc.jpg' width="50%">
 
