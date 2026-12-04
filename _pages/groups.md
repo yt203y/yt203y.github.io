@@ -7,10 +7,13 @@ modified: 2026-09-06
 {% include base_path %}
 {% include toc %}
 
+### STT52  
+@Khon Kaen, November 2026
 <img src='/images/stt52.jpg' width="50%">
-
+### Group dinner
+@Vantage Point, May 2026
 <img src='/images/vantage-point-may2026.jpeg'  width="50%">
-
+@Tenjo, Future park Rangsit, 2024
 <img src='/images/eating-2024.jpeg' width="50%">
 
 ## Group Members
@@ -21,9 +24,9 @@ modified: 2026-09-06
 
 
 ## Alumni (Thammasat) 
-1. Mr. Natthakit Singhanatkaisi (MSc)
-1. Mr. Rangsiman Ketkaew (MSc now at [ETHZ](https://rangsimanketkaew.github.io)) 
-1. Ms. Kerida Ruamdee (MSc)
+1. Mr. Natthakit Singhanatkaisi (BSc&MSc)
+1. Mr. Rangsiman Ketkaew (BSc&MSc now at [ETHZ](https://rangsimanketkaew.github.io)) 
+1. Ms. Kerida Ruamdee (BSc&MSc)
 1. Ms. Yenruedee Thiangjit (MSc)
 1. Ms. Chakhon Salee 
 1. Ms. Wimonsiri Tanomsridachchai (MSc)
@@ -32,14 +35,15 @@ modified: 2026-09-06
 1. Ms. Chinnipha Wannaphun (BSc)
 
 ## Alumni (Mahidol) 
-1. Ms. Tosaporn Sattasathuchana (Bsc, now at Hawaii U.) 
+1. Ms. Tosaporn Sattasathuchana (BSc, now at Hawaii U.) 
 1. Ms. Pornthip Tongying (MSc, now at Silpakorn U.)
 1. Mr. Wikorn Panyain (MSc, now at Naresuan U.)
-1. Mr. Tawinan Chiewchanchamnankij (Bsc, now at Mahidol U.)
-1. Mr. Taweetham Limpanuparb (Bsc, now in Australia) 
-1. Ms. Supacharee Roddecha (MSc, now at Kasetsart U.)
+1. Mr. Tawinan Chiewchanchamnankij (BSc, now at Mahidol U.)
+1. Mr. Chan La-o-vorakiat (BSc, now at Seagate)
+1. Mr. Taweetham Limpanuparb (BSc, now in Australia) 
+1. Ms. Supacharee Roddecha (BSc&MSc, now at Kasetsart U.)
 1. Ms. Ketthip Phanasant Supavanich (PhD, now at Ministry of education)
-1. Ms. Panida Surawattanawong (Bsc, now at Mahidol U.)
-1. Ms. Duangporn Wanapun (Bsc, now in US) 
+1. Ms. Panida Surawattanawong (BSc, now at Mahidol U.)
+1. Ms. Duangporn Wanapun (BSc, now in US) 
 
 
