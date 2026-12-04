@@ -88,9 +88,21 @@ Natthakit Singhanatkaisi presented a talk about his dye adsorption calculation a
 
 <img src='/images/vantage-point-may2026.jpeg'  width="50%">
 
+
+@ตำลาว, Central Ladprao, 2026 (with Dr.Tosaporn Sattasathuchana of U. Hawaii)
+
+<img src='/images/eating-tosaporn.jpeg' width="50%">
+
+
+
 @Tenjo, Future park Rangsit, 2024
 
 <img src='/images/eating-2024.jpeg' width="50%">
+
+
+@BBQ Plaza, Future park Rangsit, 2024-2025
+
+<img src='/images/bbqplaza.jpeg' width="50%">
 
 
 @Otoya,  2024
