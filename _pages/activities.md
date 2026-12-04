@@ -86,7 +86,7 @@ Natthakit Singhanatkaisi presented a talk about his dye adsorption calculation a
 
 @Baiyok 2 Tower, 2024
 
-<img src='/images/baiyok-2024.jpg' width="50%">
+<img src='/images/baiyok.jpg' width="50%">
 
 
 
