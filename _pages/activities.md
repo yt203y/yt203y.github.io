@@ -33,6 +33,13 @@ A visit to Prof.Dr. Marimuthu Citartan's laboratory at the Cancer Research Insti
 <img src='/images/cita.jpg' width="50%">
 
 
+### PACCON 2026, Naresuan University,Phitsanulok, Febraury 2026
+
+Wandee Inwong presented her work on molecular dynamics simulation of crown ether binding to lithium. It is a good opportunity to meet Asst.Prof.Dr.Supacharee Roddecha, KU, and Assoc.Prof.Dr. Wikorn Punyain, NU. 
+
+<img src='/images/paccon2026.jpeg' width="50%">
+
+
 ### YCU-TU Mini Symposium at Faculty of Science and Technology, Thammasat University 2025
 
 A groups of Faculties and students from Yokohama City University (YCU) visited Thammasat University. This photo is from the mini-symposium during their visit. 
