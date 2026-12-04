@@ -7,13 +7,22 @@ modified: 2026-09-06
 {% include base_path %}
 {% include toc %}
 
-### STT52  
-@Khon Kaen, November 2026
+### Academic Activities  
+@STT52, Khon Kaen, November 2026
+
 <img src='/images/stt52.jpg' width="50%">
+
+<img src='/images/stt-wandee.jpg' width="50%">
+
+<img src='/images/stt-bronze.jpg' width="50%">
+
 ### Group dinner
 @Vantage Point, May 2026
+
 <img src='/images/vantage-point-may2026.jpeg'  width="50%">
+
 @Tenjo, Future park Rangsit, 2024
+
 <img src='/images/eating-2024.jpeg' width="50%">
 
 ## Group Members
