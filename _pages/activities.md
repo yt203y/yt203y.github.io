@@ -42,11 +42,11 @@ Wandee Inwong presented her work on molecular dynamics simulation of crown ether
 
 ### YCU-TU Mini Symposium at Faculty of Science and Technology, Thammasat University 2025
 
-A groups of Faculties and students from Yokohama City University (YCU) visited Thammasat University. This photo is from the mini-symposium during their visit. 
+A group of Faculties and students from Yokohama City University (YCU) visited Thammasat University. This photo is from the mini-symposium during their visit. 
 
 <img src='/images/ycu-tu-visit.jpg' width="50%">
 
-Students enjoyed relaxation at the famous Future Park & Zpell Rangsit ("arguably the biggest department store in Rangsit..")
+Students enjoyed relaxation after the mini symposium at the famous Future Park & Zpell Rangsit ("arguably the biggest department store in Rangsit..")
 
 <img src='/images/ycu-tu-visit2.jpg' width="50%">
 
