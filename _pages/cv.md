@@ -23,7 +23,7 @@ Work experience
 * 2009-2011: Researcher
   * National Nanotechnology Center, NSTDA
 * 1995-2008: Lecturer, Assistant Professor
-  * Department of Chemistry, Faculty of Science and Technology, Thammasat University
+  * Department of Chemistry, Faculty of Science, Mahidol University
 
 
 Skills
