@@ -6,9 +6,12 @@ modified: 2026-09-06
 
 {% include base_path %}
 {% include toc %}
-<img src='/images/stt52.jpg'>
-<img src='/images/vantage-point-may2026.jpeg'>
-<img src='/images/eating-2024.jpeg'>
+
+<img src='/images/stt52.jpg' width="50%">
+
+<img src='/images/vantage-point-may2026.jpeg'  width="50%">
+
+<img src='/images/eating-2024.jpeg' width="50%">
 
 ## Group Members
 1. Mr. Tri Cao Vu (PhD student)
@@ -26,7 +29,7 @@ modified: 2026-09-06
 1. Ms. Wimonsiri Tanomsridachchai (MSc)
 1. Mr. Phoom Chumponanomakhun (MSc)
 1. Ms.Aphiradee Syananondh (MSc)
-1. Ms. Chinnipha Wannaphun (BSc student)
+1. Ms. Chinnipha Wannaphun (BSc)
 
 ## Alumni (Mahidol) 
 1. Ms. Tosaporn Sattasathuchana (Bsc, now at Hawaii U.) 
