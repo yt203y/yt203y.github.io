@@ -12,7 +12,15 @@ modified: 2026-09-06
 
 <img src='/images/stt52.jpg' width="50%">
 
+Wandee Inwong presented her poster on the Docking/MD of orientin/vitexin on tyrosinase. This work is the collaboration with Asst.Prof.Dr. Warangkana Pornputtapitak of Mahidol University.
+
 <img src='/images/stt-wandee.jpg' width="50%">
+
+Thittipattra Buabanprom presented her poster on the membrane simulation of Niosome. This work is the collaboration with Assoc.Prof.Dr. Pitchayanoot Rotkrua and Assoc.Prof.Dr. Boonchoy Soontornworajit.
+
+<img src='/images/stt-thitipattra.jpg' width="50%">
+
+Thittipattra Buabanprom received the bronze medal from the 2026 Young Rising Stars of Science Award
 
 <img src='/images/stt-bronze.jpg' width="50%">
 
