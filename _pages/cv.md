@@ -105,6 +105,5 @@ Administrative Service and leadership
 Additional Experiences
 ======
 * 1990: participated in the 21st International Physics Olympiad, Groningen, Netherlands
-* 1994: 4 months (1 semester) student exchange at the James Cook University, North Queensland, Australia
-* 2006-2007: Working Group to the Minister of Science and Technology 
 * 2011-2016: Committee on the Compilation of the Dictionary of Scientific Terms of the Office of the Royal Society
+* Reviewers of International Journals (Pulishers: ACS, Elsevier, Wileys, Springer, Taylor& Francis)
