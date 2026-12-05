@@ -28,14 +28,14 @@ Thittipattra Buabanprom received a bronze medal from the 2026 Young Rising Stars
 
 ### Cancer Research Institute, USM visit
 
-A visit to Prof.Dr. Marimuthu Citartan's laboratory at the Cancer Research Institute, University of Sain Malaysia, Penang, Malaysia in October 2026. Prof. Citartan ("Cita") collaborated with us on LeptDapt apatamer which resulted in ACS Omega publication. We plan to collaborate further in the use of aptamer in Cancer and Infectious diseases treatment & diagnostics. He also agreed to be thesis co-advisor for Mr. Tri C. Vu's PhD study. 
+A visit to Prof.Dr. Marimuthu Citartan's laboratory at the Cancer Research Institute, University of Sains Malaysia, Penang, Malaysia in October 2026. Prof. Citartan ("Cita") collaborated with us on LeptDapt apatamer which resulted in ACS Omega publication. We plan to collaborate further in the use of aptamer in Cancer and Infectious diseases treatment & diagnostics. He also agreed to be a thesis co-advisor for Mr. Tri C. Vu's PhD study. 
 
 <img src='/images/cita.jpg' width="50%">
 
 
-### PACCON 2026, Naresuan University,Phitsanulok, Febraury 2026
+### PACCON 2026, Naresuan University, Phitsanulok, Febraury 2026
 
-Wandee Inwong presented her work on molecular dynamics simulation of crown ether binding to lithium. It is a good opportunity to meet Asst.Prof.Dr.Supacharee Roddecha, KU, and Assoc.Prof.Dr. Wikorn Punyain, NU. 
+Wandee Inwong presented her work on molecular dynamics simulation of crown ether binding to lithium. A good opportunity to meet friends like Asst.Prof.Dr.Supacharee Roddecha, KU, and Assoc.Prof.Dr. Wikorn Punyain, NU. 
 
 <img src='/images/paccon2026.jpeg' width="50%">
 
@@ -83,13 +83,13 @@ Natthakit Singhanatkaisi presented a talk about his dye adsorption calculation a
 
 
 
-## Group dinner
+## Group dinners
 @Vantage Point, May 2026
 
 <img src='/images/vantage-point-may2026.jpeg'  width="50%">
 
 
-@ตำลาว, Central Ladprao, 2026 (with Dr.Tosaporn Sattasathuchana of U. Hawaii)
+@ตำลาว (Tum Lao), Central Ladprao, 2026 (with Dr.Tosaporn Sattasathuchana of U. Hawaii)
 
 <img src='/images/eating-tosaporn.jpeg' width="50%">
 
