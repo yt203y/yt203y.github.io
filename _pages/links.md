@@ -10,6 +10,7 @@ modified: 2026-12-05
 ## Chemistry 
 
 ## Computational Chemistry 
+
 ### Softwares 
 * [Gromacs Molecular dynamics code](www.gromacs.org)
 * [NAMD Molecular dynamics code](https://www.ks.uiuc.edu/Research/namd/)
@@ -17,6 +18,10 @@ modified: 2026-12-05
 * [VMD Visualization& MD Trajectory Analysis](https://www.ks.uiuc.edu/Research/vmd/)
 * [Multiwfn Post QM analysis](http://sobereva.com/multiwfn/)
 * [ORCA DFT code](https://orcaforum.kofo.mpg.de/)
+
+## Tips
+* [CompChem website with useful tips on MD simulation ](https://www.compchems.com)
+* [ Another CompChrm website](https://emleddin.github.io/comp-chem-website/index.html)
 
 ## Great writing sites
 
