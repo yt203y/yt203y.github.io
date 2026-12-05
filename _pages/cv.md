@@ -56,28 +56,28 @@ English to Thai Translation (หนังสือแปล)
 ======
 1. Disappearing Spoon by Sam Kean
    
-      <img src='/images/ds.jpg' width="400">
+   <img src='/images/ds.jpg' width="400">
 1. In Persuit of Unknown: 17 equations that changed the world by Ian Stewart
    
-       <img src='/images/17e.jpg' width="400">
+  <img src='/images/17e.jpg' width="400">
 1. Discoveries by Alan Lightman
    
-          <img src='/images/ds.jpg' width="400">
+  <img src='/images/dc.jpg' width="400">
 1. Prodigal Genius: The life of Nikolas Tesla by  J. J. O'Neill
    
-          <img src='/images/pg.jpg' width="400">
+  <img src='/images/pg.jpg' width="400">
 1. Napoleon's Buttons: How 17 molecules changed History by  P. Le Coutour and J. Burreson
    
-             <img src='/images/nb.jpg' width="400">
+  <img src='/images/nb.jpg' width="400">
 1. Molecules at an Exhibition by John Emsley
    
-               <img src='/images/me.jpg' width="400">
+  <img src='/images/me.jpg' width="400">
 1. The Rise of Nanotech: Scientific American's special issue by Scientific American
    
-                        <img src='/images/rn.jpg' width="400">
+  <img src='/images/rn.jpg' width="400">
 1. Chemistry (9-12th editions) by Raymond Chang
    
-                        <img src='/images/chang.jpg' width="400">
+  <img src='/images/chang.jpg' width="400">
 
 
 Teaching
