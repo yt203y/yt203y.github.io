@@ -13,8 +13,13 @@ redirect_from:
 Education
 ======
 
-* B.Sc. in Chemistry, Mahidol University, 1995
-* Ph.D in Theoretical Chemistry, Cambridge University, 1999
+* B.Sc. in Chemistry, Mahidol University, Thailand, 1995
+* Ph.D. in Theoretical Chemistry, Cambridge University, UK, 1999 
+
+Training 
+======
+* DAAD program "The 37th international seminar in physical chemistry" at the University of Karlsruhe, Germany, 2001-2002
+
 
 Work experience
 ======
@@ -70,7 +75,7 @@ Administrative Service and leadership
 ======
 * 2021-2024: Thammasat University Center of Scientific Equipment for Advanced Research Director 
   * Thammasat University
-* 2021-2024: Deputy Director of Thammasat University Science and Advanced Technology Center (TUSAT)
+* 2019-2021: Deputy Director of Thammasat University Science and Advanced Technology Center (TUSAT)
   * Thammasat University
 * 2017-2019: Director, SCIUS Suankularb Rangsit School-Thammasat Rangsit Program
   * Faculty of Science and Technology, Thammasat University
