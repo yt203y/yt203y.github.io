@@ -104,6 +104,6 @@ Administrative Service and leadership
 
 Additional Experiences
 ======
-* 1990: participated in the 21st International Physics Olympiad, Groningen, Netherlands
-* 2011-2016: Committee on the Compilation of the Dictionary of Scientific Terms of the Office of the Royal Society
-* Reviewers of International Journals (Pulishers: ACS, Elsevier, Wileys, Springer, Taylor& Francis)
+* 1990: participated in the 21st International Physics Olympiad (IPhO), Groningen, Netherlands
+* 2011-2016: Committee on the Compilation of the Dictionary of Scientific Terms of the Office of the Royal Society (กรรมการศัพท์วิทยาศาสตร์ สำนักงานราชบัณฑิตยสภา)
+* Reviewer of International Journals (Publishers: ACS, Elsevier, Wileys, Springer, Taylor&Francis,MDPI)
