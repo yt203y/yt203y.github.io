@@ -1,9 +1,8 @@
 ---
-title: "Charantin A, Charantin B and Momordicine I Contents in Thai Bitter Melon (Momordica charantia L.) Vary with Genotype and Growing Conditions: Implications for In Vitro Antidiabetic Activity"
+title: "Charantin A, Charantin B and Momordicine I Contents in Thai Bitter Melon (*Momordica charantia L.*) Vary with Genotype and Growing Conditions: Implications for In Vitro Antidiabetic Activity"
 collection: publications
-permalink: /publications/2026plants
-excerpt: 'Bitter melon (Momordica charantia L.) is widely used to manage diabetes, but the contents of its antidiabetic marker compounds vary considerably among raw materials.
-
+permalink: /publications/plants2026
+excerpt: 'Bitter melon (Momordica charantia L.) is widely used to manage diabetes, but the contents of its antidiabetic marker compounds vary considerably among raw materials.'
 date: 2026-12-11
 venue: 'Plants'
 paperurl: '[https://doi.org/10.3390/plants15243893](https://doi.org/10.3390/plants15243893)'
