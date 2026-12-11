@@ -9,6 +9,13 @@ modified: 2026-12-04
 
 ## Academic Activities  
 
+### JST Sakura Science program (December 2026) 
+@Yokohama City University, 7-17 December 2026
+Our students, Chinnipha, Thitipattra and Tri, participated in JST Sakura Science program at Yokohama City university (YCU). 
+
+<img src='/images/shibuyac.jpg' width="50%">
+
+
 ### STT52  (2026)
 @Khon Kaen, November 2026
 
