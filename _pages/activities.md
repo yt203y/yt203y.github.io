@@ -16,6 +16,19 @@ Our students, Chinnipha, Thitipattra and Tri, participated in JST Sakura Science
 <img src='/images/shibuyac.jpg' width="50%">
 
 
+Thitipattra presented her poster on niosome simulation.
+
+<img src='/images/bowl-poster.jpg' width="50%">
+
+Chinnipha presented her poster on Virtual screening from thai BACMUSHBASE database.
+
+<img src='/images/mint-poster.jpg' width="50%">
+
+Tri Vu present a talk on his ongoing work about MD simulation of temperature-sensitive fluorescent protein (the picture shown here is Mr.Tri Vu with Prof.Tachikawa from Yokohama city university)
+
+<img src='/images/tri-vu.jpeg' width="50%">
+
+
 ### STT52  (2026)
 @Khon Kaen, November 2026
 
