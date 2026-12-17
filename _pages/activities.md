@@ -26,7 +26,7 @@ Chinnipha presented her poster on Virtual screening from thai BACMUSHBASE databa
 
 Tri Vu present a talk on his ongoing work about MD simulation of temperature-sensitive fluorescent protein (the picture shown here is Mr.Tri Vu with Prof.Tachikawa from Yokohama city university)
 
-<img src='/images/tri-vu.jpeg' width="50%">
+<img src='/images/tri-vu-.jpeg' width="50%">
 
 
 ### STT52  (2026)
