@@ -104,6 +104,12 @@ Natthakit Singhanatkaisi presented a talk about his dye adsorption calculation a
 
 
 ## Group dinners
+
+@Fishmonger, December 2026
+
+<img src='/images/fishmonger.jpg'  width="50%">
+
+
 @Vantage Point, May 2026
 
 <img src='/images/vantage-point-may2026.jpeg'  width="50%">
